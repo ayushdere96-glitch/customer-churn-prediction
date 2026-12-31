@@ -2,7 +2,7 @@
 
 A machine learning project that predicts which telecom customers are likely to leave, and suggests what a company can do to keep them. It includes a full data analysis notebook and an interactive **Streamlit app**.
 
-**🔗 Live app:** [https://customer-churn-prediction-esmabhde7rvmazjk6pkjrd.streamlit.app/]
+**🔗 Live app:** [https://customer-churn-prediction-mrubmorunglktvn7appn7n4.streamlit.app/]
 
 ---
 
