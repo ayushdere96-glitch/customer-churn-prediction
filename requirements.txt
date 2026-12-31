@@ -1,7 +1,6 @@
-streamlit
-pandas
-numpy
-scikit-learn
-imbalanced-learn
+streamlit==1.64.0
+numpy==2.4.0
+pandas==2.3.3
+scikit-learn==1.8.0
+joblib==1.5.3
 plotly
-joblib
